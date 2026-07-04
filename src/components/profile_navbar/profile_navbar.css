@@ -1,0 +1,184 @@
+.navbar {
+  position: fixed;
+  top: 10px;
+  left: 0%;
+  transform: translateX(-50%);
+  width: 100%;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 60px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .15);
+}
+
+.navContainer {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 15px 35px;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:20px;
+
+font-weight:700;
+
+color:var(--white);
+
+}
+
+.logoIcon{
+
+font-size:30px;
+
+color:#61DBFB;
+
+animation:spin 12s linear infinite;
+
+}
+
+.navLinks{
+
+display:flex;
+
+gap:30px;
+
+list-style:none;
+
+}
+
+.navLinks a{
+
+color:var(--white);
+
+font-size:17px;
+
+font-weight:500;
+
+position:relative;
+
+transition:.3s;
+
+}
+
+.navLinks a::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-8px;
+
+left:0;
+
+width:0%;
+
+height:2px;
+
+background:white;
+
+transition:.4s;
+
+}
+
+.navLinks a:hover::after{
+
+width:100%;
+
+}
+
+.navLinks a:hover{
+
+color:white;
+
+}
+
+.hireBtn{
+
+padding:14px 28px;
+
+border:none;
+
+border-radius:40px;
+
+background:white;
+
+color:var(--bg-dark);
+
+font-weight:700;
+
+font-size:16px;
+
+transition:.35s;
+
+}
+
+.hireBtn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(255,255,255,.35);
+
+}
+
+@keyframes spin{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+@media(max-width:1000px){
+
+.navLinks{
+
+display:none;
+
+}
+
+.hireBtn{
+
+display:none;
+
+}
+
+.navContainer{
+
+padding:18px 25px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+}
+
+}

@@ -1,0 +1,1001 @@
+.hero {
+  position: relative;
+  /* min-height: 100vh; */
+  /* overflow: hidden; */
+  padding-top: 120px;
+    top: 0;
+    height: 100vh;
+    z-index: 1;
+    overflow: hidden;
+
+    background: linear-gradient(
+        180deg,
+        #23134d 0%,
+        #35206d 35%,
+        #4b2e8e 70%,
+        #5d39aa 100%
+    );
+
+  /* background-size: 400% 400%; */
+
+  /* will-change: transform; */
+}
+.heroWrapper {
+    position: relative;
+}
+.heroReveal {
+  height: 100vh;   /* 🔥 CRITICAL */
+  position: relative;
+}
+
+
+/* .heroRevealWrapper {
+    position: relative; */
+    /* margin-top: -100vh; */
+    /* z-index: 2; */
+/* } */
+.heroContainer {
+  width: min(1200px, 92%);
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 70px;
+}
+
+/* ========================= */
+/* BACKGROUND */
+/* ========================= */
+
+.gradient {
+  position: absolute;
+  inset: 0;
+
+   background: linear-gradient(
+        180deg,
+        #23134d 0%,
+        #35206d 35%,
+        #4b2e8e 70%,
+        #5d39aa 100%
+    );
+
+
+  opacity: .9;
+}
+
+.blur {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(110px);
+}
+
+.blur1 {
+  width: 280px;
+  height: 280px;
+
+  background: #B6AFE8;
+
+  top: -80px;
+  left: -60px;
+}
+
+.blur2 {
+  width: 320px;
+  height: 320px;
+
+  background: #8B82C5;
+
+  right: -100px;
+  top: 150px;
+}
+
+.blur3 {
+  width: 260px;
+  height: 260px;
+
+  background: #9B92D4;
+
+  bottom: -80px;
+  left: 40%;
+}
+
+/* ========================= */
+/* LEFT */
+/* ========================= */
+
+.heroLeft {
+
+  flex:1;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  position:relative;
+
+}
+
+.imageWrapper{
+
+position:relative;
+
+width:470px;
+height:450px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.blob{
+
+position:absolute;
+
+width:420px;
+height:420px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.25);
+
+border-radius:
+58% 42% 61% 39%
+/
+42% 38% 62% 58%;
+
+box-shadow:
+0 25px 60px rgba(0,0,0,.25);
+
+}
+
+.profileImage{
+
+position:absolute;
+
+width:350px;
+height:430px;
+
+object-fit:cover;
+
+z-index:2;
+
+border-radius:35px;
+
+}
+
+/* ========================= */
+/* RIGHT */
+/* ========================= */
+
+.heroRight{
+
+flex:1;
+
+position:relative;
+
+z-index:5;
+
+}
+
+.smallTitle{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:rgba(255,255,255,.12);
+
+border:1px solid rgba(255,255,255,.25);
+
+border-radius:50px;
+
+color:#F5F5FC;
+
+margin-bottom:30px;
+
+font-size:17px;
+
+}
+
+.heroRight h1{
+
+font-size:44px;
+
+line-height:1.05;
+
+font-weight:800;
+
+color:#F5F5FC;
+
+margin-bottom:25px;
+
+}
+
+.heroRight h1 span{
+
+background:linear-gradient(
+90deg,
+#F5F5FC,
+#C9C4F3
+);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+.heroRight p{
+
+font-size:18px;
+
+line-height:1.9;
+
+color:#D6D1F2;
+
+margin-bottom:20px;
+
+max-width:620px;
+
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.heroButtons{
+
+display:flex;
+
+gap:20px;
+
+margin-bottom:25px;
+
+}
+
+.primaryBtn{
+
+padding:10px 38px;
+
+border:none;
+
+border-radius:50px;
+
+background:#F5F5FC;
+
+color:#6D63A7;
+
+font-size:15px;
+
+font-weight:700;
+
+transition:.35s;
+
+}
+
+.primaryBtn:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 15px 30px rgba(255,255,255,.3);
+
+}
+
+.secondaryBtn{
+
+padding:10px 38px;
+
+border-radius:50px;
+
+background:transparent;
+
+border:2px solid #C9C4F3;
+
+color:white;
+
+font-size:15px;
+
+transition:.35s;
+
+}
+
+.secondaryBtn:hover{
+
+background:white;
+
+color:#6D63A7;
+
+}
+
+/* ========================= */
+/* STATS */
+/* ========================= */
+
+.stats{
+
+display:flex;
+
+gap:22px;
+
+}
+
+.statCard{
+
+width:130px;
+
+padding:20px;
+
+background:rgba(255,255,255,.10);
+
+border:1px solid rgba(255,255,255,.15);
+
+backdrop-filter:blur(18px);
+
+border-radius:22px;
+
+text-align:center;
+
+}
+
+.statCard h2{
+
+font-size:24px;
+
+/* margin-bottom:5px; */
+
+color:white;
+
+}
+
+.statCard span{
+
+color:#D6D1F2;
+
+font-size:12px;
+
+}
+/* ============================= */
+/* FLOATING ICONS */
+/* ============================= */
+
+.icon{
+    position:absolute;
+    width:70px;
+    height:70px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    font-size:34px;
+
+    color:white;
+
+    z-index:5;
+}
+
+/* React */
+
+.react{
+
+top:10px;
+left:10px;
+
+color:#61DBFB;
+
+animation:
+float1 4s ease-in-out infinite,
+rotateReact 10s linear infinite;
+
+}
+
+/* Github */
+
+.github{
+
+bottom:20px;
+left:30px;
+
+animation:float2 5s ease infinite;
+
+}
+
+/* Android */
+
+.android{
+
+top:80px;
+right:-20px;
+
+color:#3DDC84;
+
+animation:float3 4.5s ease infinite;
+
+}
+
+/* Apple */
+
+.apple{
+
+bottom:60px;
+right:-20px;
+
+animation:float4 5s ease infinite;
+
+}
+
+/* Firebase */
+
+.firebase{
+
+top:180px;
+left:-60px;
+
+color:#FFA611;
+
+animation:float5 6s ease infinite;
+
+}
+
+/* Expo */
+
+.expo{
+
+top:-30px;
+right:120px;
+
+animation:float6 5s ease infinite;
+
+}
+
+/* JS */
+
+.js{
+
+bottom:-15px;
+right:100px;
+
+color:#F7DF1E;
+
+animation:float7 5s ease infinite;
+
+}
+
+/* TS */
+
+
+.ts{
+  bottom:150px;
+  left:-5px;
+
+  color:#3178C6;
+
+  animation: float 5s ease-in-out infinite;
+}
+/* Redux */
+
+.redux{
+
+left:-30px;
+bottom:170px;
+
+color:#764ABC;
+
+animation:float9 5s ease infinite;
+
+}
+
+/* Node */
+
+.node{
+
+right:30px;
+bottom:150px;
+
+color:#3C873A;
+
+animation:float10 6s ease infinite;
+
+}
+
+/* Figma */
+
+.figma{
+
+left:100px;
+top:-20px;
+
+animation:float11 5s ease infinite;
+
+}
+
+
+/* ============================= */
+/* SCROLL */
+/* ============================= */
+
+.scrollDown{
+
+position:absolute;
+
+bottom:40px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+font-size:16px;
+
+letter-spacing:2px;
+
+color:white;
+
+animation:scrollMove 2s infinite;
+
+}
+
+
+/* ============================= */
+/* HOVER */
+/* ============================= */
+
+.imageWrapper:hover .blob{
+
+transform:scale(1.05);
+
+transition:.5s;
+
+}
+
+.imageWrapper:hover .profileImage{
+
+transform:translateY(-10px);
+
+transition:.5s;
+
+}
+
+
+/* ============================= */
+/* ANIMATIONS */
+/* ============================= */
+
+@keyframes heroGradient{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+.hero{
+
+animation:heroGradient 12s ease infinite;
+
+}
+
+@keyframes rotateReact{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+@keyframes float1{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+@keyframes float2{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(20px);
+
+}
+
+}
+
+@keyframes float3{
+
+0%,100%{
+
+transform:translateX(0);
+
+}
+
+50%{
+
+transform:translateX(18px);
+
+}
+
+}
+
+@keyframes float4{
+
+0%,100%{
+
+transform:translate(-8px,0);
+
+}
+
+50%{
+
+transform:translate(8px,-18px);
+
+}
+
+}
+
+@keyframes float5{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-25px);
+
+}
+
+}
+
+@keyframes float6{
+
+0%,100%{
+
+transform:translateX(0);
+
+}
+
+50%{
+
+transform:translateX(-20px);
+
+}
+
+}
+
+@keyframes float7{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-16px);
+
+}
+
+}
+
+@keyframes float8{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(22px);
+
+}
+
+}
+
+@keyframes float9{
+
+0%,100%{
+
+transform:translateX(0);
+
+}
+
+50%{
+
+transform:translateX(20px);
+
+}
+
+}
+
+@keyframes float10{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+@keyframes float11{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(18px);
+
+}
+
+}
+
+@keyframes scrollMove{
+
+0%,100%{
+
+transform:translate(-50%,0);
+
+}
+
+50%{
+
+transform:translate(-50%,12px);
+
+}
+
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media(max-width:1100px){
+
+.heroContainer{
+
+flex-direction:column;
+
+text-align:center;
+
+padding-top:40px;
+
+}
+
+.heroLeft{
+
+order:1;
+
+}
+
+.heroRight{
+
+order:2;
+
+}
+
+.heroRight h1{
+
+font-size:56px;
+
+}
+
+.heroRight p{
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+.heroButtons{
+
+justify-content:center;
+
+}
+
+.stats{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.imageWrapper{
+
+width:380px;
+
+height:380px;
+
+}
+
+.blob{
+
+width:340px;
+
+height:340px;
+
+}
+
+.profileImage{
+
+width:280px;
+
+height:350px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+padding-top:110px;
+
+}
+
+.heroRight h1{
+
+font-size:42px;
+
+}
+
+.heroRight p{
+
+font-size:17px;
+
+line-height:1.7;
+
+}
+
+.heroButtons{
+
+flex-direction:column;
+
+}
+
+.primaryBtn,
+.secondaryBtn{
+
+width:100%;
+
+}
+
+.imageWrapper{
+
+width:300px;
+
+height:300px;
+
+}
+
+.blob{
+
+width:270px;
+
+height:270px;
+
+}
+
+.profileImage{
+
+width:220px;
+
+height:280px;
+
+}
+
+.icon{
+
+width:52px;
+
+height:52px;
+
+font-size:24px;
+
+}
+
+.statCard{
+
+width:120px;
+
+padding:18px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.heroRight h1{
+
+font-size:34px;
+
+}
+
+.smallTitle{
+
+font-size:14px;
+
+}
+
+.heroRight p{
+
+font-size:15px;
+
+}
+
+.scrollDown{
+
+display:none;
+
+}
+
+}

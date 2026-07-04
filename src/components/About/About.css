@@ -1,0 +1,611 @@
+/*==========================
+ABOUT SECTION
+==========================*/
+
+.about{
+    position:relative;
+    min-height:100vh;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:120px 0;
+
+     background: linear-gradient(
+        180deg,
+        #23134d 0%,
+        #35206d 35%,
+        #4b2e8e 70%,
+        #5d39aa 100%
+    );
+}
+/*==========================
+BACKGROUND BLURS
+==========================*/
+
+/*==========================
+BACKGROUND BLURS
+==========================*/
+
+.bgCircle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(140px);
+    z-index:0;
+}
+
+/* Top Left Glow */
+
+.bg1{
+    width:500px;
+    height:500px;
+
+    background:radial-gradient(
+        circle,
+        rgba(183,161,255,.55) 0%,
+        rgba(124,95,228,.35) 45%,
+        rgba(69,45,130,0) 100%
+    );
+
+    top:-180px;
+    left:-180px;
+
+    opacity:.9;
+}
+
+/* Bottom Right Glow */
+
+.bg2{
+    width:420px;
+    height:420px;
+
+    background:radial-gradient(
+        circle,
+        rgba(138,109,255,.50) 0%,
+        rgba(93,57,170,.35) 50%,
+        rgba(53,32,109,0) 100%
+    );
+
+    right:-140px;
+    bottom:-120px;
+
+    opacity:.85;
+}
+/*==========================
+WRAPPER
+==========================*/
+
+.aboutWrapper{
+    width:min(1150px,92%);
+    margin:auto;
+    position:relative;
+    z-index:5;
+}
+
+/*==========================
+MAIN CARD
+==========================*/
+
+.aboutCard{
+    position:relative;
+    margin-top:130px;
+    border-radius:45px;
+
+    background:linear-gradient(
+        180deg,
+        rgba(255,255,255,.13),
+        rgba(255,255,255,.08)
+    );
+
+    backdrop-filter:blur(22px);
+    border:1px solid rgba(255,255,255,.18);
+
+    box-shadow:
+        0 35px 70px rgba(35,25,75,.25),
+        inset 0 1px 0 rgba(255,255,255,.2);
+
+    padding:180px 70px 70px;
+}
+
+/*==========================
+PROFILE (UPDATED)
+==========================*/
+
+.profileWrapper{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    top:-110px;
+    width:240px;
+    height:240px;
+    z-index:10;
+}
+
+/* glowing animated circle */
+.profileCircle{
+    position:absolute;
+    inset:0;
+    border-radius:50%;
+    background:linear-gradient(145deg,#B6AFE8,#8C82D3);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,.25),
+        0 0 40px rgba(182,175,232,.6);
+
+    animation:pulseGlow 5s ease-in-out infinite;
+}
+
+/* image */
+.profileWrapper img{
+    position:absolute;
+    width:210px;
+    height:210px;
+    object-fit:cover;
+    left:15px;
+    top:15px;
+    border-radius:50%;
+    border:6px solid rgba(255,255,255,.18);
+    z-index:3;
+
+    animation:float 6s ease-in-out infinite;
+}
+
+/* floating icons upgrade */
+.floating{
+    position:absolute;
+    width:58px;
+    height:58px;
+    border-radius:18px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:28px;
+
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+
+    animation:float 5s ease-in-out infinite;
+    transition:.3s;
+}
+
+.floating:hover{
+    transform:scale(1.15);
+}
+
+.react{ top:-20px; left:-30px; color:#61DAFB; }
+.android{ right:-25px; top:20px; color:#3DDC84; }
+/* .apple{ bottom:15px; left:-20px; } */
+.github{ right:-20px; bottom:-10px; }
+
+/* animation */
+@keyframes pulseGlow{
+    0%,100%{
+        transform:scale(1);
+        box-shadow:0 25px 50px rgba(0,0,0,.25), 0 0 25px rgba(182,175,232,.4);
+    }
+    50%{
+        transform:scale(1.05);
+        box-shadow:0 30px 60px rgba(0,0,0,.35), 0 0 60px rgba(182,175,232,.7);
+    }
+}
+
+
+
+/*==========================
+CONTENT
+==========================*/
+
+.aboutContent{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.aboutTag{
+    display:inline-block;
+    padding:12px 28px;
+    border-radius:40px;
+
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.2);
+
+    color:#F5F5FC;
+    font-weight:700;
+    letter-spacing:2px;
+
+    margin-bottom:25px;
+}
+
+.aboutContent h2{
+    font-size:58px;
+    color:white;
+    margin-bottom:20px;
+    font-weight:800;
+}
+
+.aboutContent h2 span{
+    color:#D7D1FF;
+}
+
+.aboutContent p{
+    font-size:18px;
+    line-height:1.9;
+    color:#E7E4FF;
+    max-width:760px;
+    margin:0 auto 60px;
+}
+
+/*==========================
+SKILLS SECTION (UPGRADED ONLY)
+==========================*/
+
+.aboutSkillsSection{
+    display:flex;
+    align-items:center;
+    gap:60px;
+    margin-bottom:60px;
+}
+
+/* LEFT */
+.progressSide{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* RIGHT */
+.skillsSide{
+    flex:2;
+}
+
+/* GRID */
+.skillsGrid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+/* SKILL CARD (IMPROVED ONLY HOVER) */
+.skill{
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    padding:22px 24px;
+    border-radius:22px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,.18),
+        rgba(255,255,255,.08)
+    );
+
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.18);
+
+    transition:.4s ease;
+}
+
+/* glow effect */
+.skill::before{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    top:-120px;
+    right:-100px;
+
+    background:rgba(255,255,255,.08);
+    transition:.5s;
+}
+
+/* hover */
+.skill:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 25px 50px rgba(50,35,105,.35);
+}
+
+.skill:hover::before{
+    transform:scale(1.5);
+}
+
+/* icon */
+.skill svg{
+    width:62px;
+    height:62px;
+    flex-shrink:0;
+    padding:15px;
+    border-radius:18px;
+
+    color:white;
+    background:linear-gradient(135deg,#B89DFF,#8674E9);
+    box-shadow:0 12px 25px rgba(95,70,180,.45);
+}
+
+/* text */
+.skill h4{
+    color:#fff;
+    font-size:20px;
+    margin-bottom:5px;
+    font-weight:700;
+}
+
+.skill small{
+    color:#DED9FF;
+    font-size:14px;
+}
+/*==========================
+DONUT CHART
+==========================*/
+
+.donutChart{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    position:relative;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+    animation:spin 14s linear infinite;
+}
+
+/* hollow center */
+.donutChart::after{
+    content:"";
+    position:absolute;
+    width:160px;
+    height:160px;
+
+    background:#7468b5;
+    border-radius:50%;
+
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+/* center text */
+.donutCenter{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:5;
+}
+
+.donutCenter h2{
+    color:#fff;
+    font-size:46px;
+}
+
+.donutCenter span{
+    color:#ddd;
+}
+
+/*==========================
+LABELS (FIXED)
+==========================*/
+
+.donutLabel{
+    position:absolute;
+    transform:translate(-50%,-50%);
+    text-align:center;
+
+    font-size:12px;
+    font-weight:600;
+
+    color:white;
+    pointer-events:none;
+
+    text-shadow:0 2px 6px rgba(0,0,0,.4);
+
+    animation:counterSpin 14s linear infinite;
+}
+
+.donutLabel small{
+    display:block;
+    font-size:11px;
+    color:#EDEDED;
+}
+
+/*==========================
+SKILL CARD (UNCHANGED STYLE)
+==========================*/
+
+.skill{
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    padding:22px 24px;
+    border-radius:22px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,.18),
+        rgba(255,255,255,.08)
+    );
+
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.18);
+
+    transition:.45s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 45px rgba(50,35,105,.28);
+}
+
+.skill svg{
+    width:62px;
+    height:62px;
+    flex-shrink:0;
+    padding:15px;
+    border-radius:18px;
+
+    color:white;
+    background:linear-gradient(135deg,#B89DFF,#8674E9);
+}
+
+/*==========================
+BUTTON FIX (IMPORTANT)
+==========================*/
+
+.aboutBtn{
+    border:none;
+    outline:none;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+    padding:18px 40px;
+
+    border-radius:60px;
+    cursor:pointer;
+
+    color:white;
+    font-size:17px;
+    font-weight:700;
+
+    background:linear-gradient(
+        135deg,
+        #A88EFF,
+        #8670F4,
+        #6C5DE6
+    );
+
+    box-shadow:0 20px 35px rgba(82,60,170,.35);
+    transition:.4s;
+}
+
+.aboutBtn:hover{
+    transform:translateY(-5px) scale(1.04);
+    box-shadow:0 28px 50px rgba(82,60,170,.45);
+}
+
+/*==========================
+ANIMATIONS
+==========================*/
+
+@keyframes float{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-16px); }
+    100%{ transform:translateY(0px); }
+}
+
+@keyframes spin{
+    from{ transform:rotate(0deg); }
+    to{ transform:rotate(360deg); }
+}
+
+@keyframes counterSpin{
+    from{ transform:translate(-50%,-50%) rotate(0deg); }
+    to{ transform:translate(-50%,-50%) rotate(-360deg); }
+}
+
+/*==========================
+RESPONSIVE
+==========================*/
+
+@media(max-width:991px){
+
+.aboutCard{
+    padding:170px 35px 45px;
+}
+
+.aboutContent h2{
+    font-size:46px;
+}
+
+.skillsGrid{
+    grid-template-columns:1fr;
+}
+
+
+
+.donutChart{
+    width:240px;
+    height:240px;
+}
+
+.donutChart::after{
+    width:135px;
+    height:135px;
+}
+}
+
+@media(max-width:768px){
+
+.profileWrapper{
+    width:190px;
+    height:190px;
+    top:-90px;
+}
+
+.profileWrapper img{
+    width:165px;
+    height:165px;
+    left:12px;
+    top:12px;
+}
+
+.aboutCard{
+    margin-top:100px;
+    border-radius:35px;
+    padding:140px 25px 35px;
+}
+
+
+.aboutContent p{
+    font-size:16px;
+    line-height:1.8;
+}
+
+.skill{
+    padding:18px;
+}
+
+.floating{
+    width:48px;
+    height:48px;
+    font-size:22px;
+}
+}
+
+@media(max-width:480px){
+
+.about{
+    padding:90px 0;
+}
+
+.aboutTag{
+    font-size:13px;
+}
+
+.aboutContent h2{
+    font-size:28px;
+}
+
+
+}
