@@ -125,8 +125,7 @@ import React, { Profiler } from "react";
 import ProfileNavbar from "./components/profile_navbar/profile_navbar";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
-import Projects from "./components/Projects/Projects";
-
+import Projects from "./components/Projects";
 function App(){
 
 return(

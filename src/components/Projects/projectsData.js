@@ -1,129 +1,268 @@
-import project from "../../assets/projects/project.png";
 const projects = [
   {
     id: 1,
-    title: "Engineering App",
-   image: project,
-    client: "Private Client",
-    category: "React Native",
+    title: "Car Parking",
+    image: "/projects/parking.png",
+    type: "website",
+    category: "React",
     year: "2025",
     description:
-      "Mobile platform to hire verified engineers and technical experts with authentication, project posting, engineer profiles and real-time chat.",
-    tech: [
-      "React Native",
-      "REST API",
-      "Redux",
-      "Firebase"
-    ],
-    live: "#",
-    github: "#"
+      "A modern smart parking platform that allows users to reserve parking spaces, manage bookings, make secure payments and monitor parking availability in real time.",
+    role: "Frontend Developer",
+    duration: "3 Months",
+    platform: "Web",
+    status: "Private Client",
+    github: "#",
+    privateRepo: true,
+    tech: ["React", "Redux", "Firebase", "Node.js"],
+    features: [
+      "Authentication",
+      "Real-time Booking",
+      "Parking Reservation",
+      "Secure Payments",
+      "Admin Dashboard",
+      "QR Code Access",
+      "Notifications",
+      "Responsive Design"
+    ]
   },
 
   {
     id: 2,
-    title: "SFAS App",
-    image: "/projects/sfas.jpg",
-    client: "Healthcare",
-    category: "Medical",
+    title: "Green Harvest",
+    image: "/projects/1.jpg",
+    type: "website",
+    category: "React",
     year: "2025",
     description:
-      "Doctor appointment booking application with authentication, scheduling, doctor profiles and secure in-app messaging.",
-    tech: [
-      "React Native",
-      "Axios",
-      "REST API"
-    ],
-    live: "#",
-    github: "#"
+      "Organic produce marketplace connecting farmers with customers through a clean shopping experience featuring secure checkout and order management.",
+    role: "Frontend Developer",
+    duration: "2 Months",
+    platform: "Web",
+    status: "Academic Project",
+    github: "#",
+    privateRepo: true,
+    tech: ["React", "Redux", "Firebase"],
+    features: [
+      "Product Catalog",
+      "Shopping Cart",
+      "Checkout",
+      "Authentication",
+      "Admin Panel",
+      "Search",
+      "Categories",
+      "Responsive UI"
+    ]
   },
 
   {
     id: 3,
+    title: "Engineering App",
+    image: "/projects/project.png",
+    type: "app",
+    category: "React Native",
+    year: "2025",
+    description:
+      "Platform connecting customers with verified engineers through authentication, profiles, real-time chat, project posting and hiring workflow.",
+    role: "React Native Developer",
+    duration: "5 Months",
+    platform: "Android / iOS",
+    status: "Private Client",
+    github: "#",
+    privateRepo: true,
+    tech: ["React Native", "Redux", "Firebase", "REST API"],
+    features: [
+      "Authentication",
+      "Engineer Profiles",
+      "Real-time Chat",
+      "Project Posting",
+      "Bookings",
+      "Push Notifications",
+      "Image Upload",
+      "User Dashboard"
+    ]
+  },
+{
+  id: 4,
+  title: "MGACS App",
+  image: "/projects/mgacs.jpeg",
+  type: "app",
+  category: "Security",
+  year: "2025",
+
+  description:
+    "Malir Garrison Access Control System (MGACS) is a secure visitor and resident management application designed for gated communities. The application enables residents to create visitor requests, manage digital gate passes, monitor vehicles and visitors, receive real-time notifications and securely access society services.",
+
+  role: "React Native Developer",
+
+  duration: "4 Months",
+
+  platform: "Android",
+
+  status: "Private Client",
+
+  github: "#",
+
+  privateRepo: true,
+
+  tech: [
+    "React Native",
+    "Redux",
+    "REST API",
+    "Firebase",
+    "Axios"
+  ],
+
+  features: [
+    "Resident Login",
+    "Visitor Requests",
+    "Digital Gate Pass",
+    "QR Code Verification",
+    "Vehicle Management",
+    "Visitor History",
+    "Push Notifications",
+    "Profile Management"
+  ]
+},
+  {
+    id: 5,
+    title: "SFAS App",
+    image: "/projects/sfas.jpeg",
+    type: "app",
+    category: "Healthcare",
+    year: "2025",
+    description:
+      "Healthcare appointment booking application with secure authentication, doctor profiles, schedules and in-app communication.",
+    role: "React Native Developer",
+    duration: "4 Months",
+    platform: "Android / iOS",
+    status: "Private Client",
+    github: "#",
+    privateRepo: true,
+    tech: ["React Native", "REST API", "Firebase", "Axios"],
+    features: [
+      "Doctor Search",
+      "Appointment Booking",
+      "Authentication",
+      "Notifications",
+      "Medical Profiles",
+      "Chat",
+      "Schedules",
+      "Reports"
+    ]
+  },
+
+  {
+    id: 6,
     title: "Skilled Man",
-    image: "/projects/skilledman.jpg",
-    client: "Commercial",
+    image: "/projects/skilledman.jpeg",
+    type: "app",
     category: "Services",
     year: "2025",
     description:
-      "Worker hiring platform allowing users to hire electricians, plumbers and repair experts with chat and authentication.",
-    tech: [
-      "React Native",
-      "Firebase"
-    ],
-    live:"https://play.google.com/store/apps/details?id=com.newskilledman",
-    github:"#"
+      "Service marketplace for hiring electricians, plumbers and technicians with live communication and booking management.",
+    role: "React Native Developer",
+    duration: "4 Months",
+    platform: "Android",
+    status: "Published",
+    github: "#",
+    privateRepo: true,
+    tech: ["React Native", "Firebase"],
+    features: [
+      "Authentication",
+      "Worker Profiles",
+      "Bookings",
+      "Live Chat",
+      "Notifications",
+      "Reviews",
+      "Location Services",
+      "History"
+    ]
   },
 
   {
-    id:4,
-    title:"My Bahria",
-    image:"/projects/bahria.jpg",
-    client:"Real Estate",
-    category:"Property",
-    year:"2025",
+    id: 7,
+    title: "My Bahria",
+    image: "/projects/mybahria.jpeg",
+    type: "app",
+    category: "Real Estate",
+    year: "2025",
     description:
-    "Real estate application with property search, Google Maps integration and advanced filters.",
-    tech:[
-      "React Native",
-      "Google Maps API"
-    ],
-    live:"https://play.google.com/store/apps/details?id=com.bahriaapp",
-    github:"#"
+      "Property search application with Google Maps integration, nearby properties and advanced search filters.",
+    role: "React Native Developer",
+    duration: "3 Months",
+    platform: "Android",
+    status: "Published",
+    github: "#",
+    privateRepo: true,
+    tech: ["React Native", "Google Maps API", "Redux"],
+    features: [
+      "Property Listings",
+      "Google Maps",
+      "Filters",
+      "Authentication",
+      "Nearby Search",
+      "Favorites",
+      "Images",
+      "Contact Agents"
+    ]
   },
 
   {
-    id:5,
-    title:"Food Delivery",
-    image:"/projects/food.jpg",
-    client:"Personal",
-    category:"Food",
-    year:"2024",
+    id: 8,
+    title: "Food Delivery",
+    image: "/projects/food.jpeg",
+    type: "app",
+    category: "Food",
+    year: "2024",
     description:
-    "Food ordering application featuring smart filters, ordering and live delivery tracking.",
-    tech:[
-      "React Native",
-      "Redux"
-    ],
-    live:"#",
-    github:"#"
+      "Food delivery application with restaurant browsing, ordering, secure payments and real-time order tracking.",
+    role: "React Native Developer",
+    duration: "2 Months",
+    platform: "Android",
+    status: "Personal Project",
+    github: "#",
+    privateRepo: true,
+    tech: ["React Native", "Redux"],
+    features: [
+      "Restaurants",
+      "Cart",
+      "Checkout",
+      "Live Tracking",
+      "Payments",
+      "Authentication",
+      "Offers",
+      "Notifications"
+    ]
   },
 
-  {
-    id:6,
-    title:"Green Harvest",
-    image:"/projects/green.jpg",
-    client:"University",
-    category:"Final Year Project",
-    year:"2023",
-    description:
-    "Online platform connecting farmers and buyers for ordering organic produce.",
-    tech:[
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "PHP"
-    ],
-    live:"#",
-    github:"#"
-  },
-
-  {
-    id:7,
-    title:"Car Parking Database",
-    image:"/projects/parking.jpg",
-    client:"University",
-    category:"Database",
-    year:"2023",
-    description:
-    "Parking record management system with searching, reporting and SQL database integration.",
-    tech:[
-      "PHP",
-      "MySQL"
-    ],
-    live:"#",
-    github:"#"
-  }
-
+  // {
+  //   id: 8,
+  //   title: "Car Parking Database",
+  //   image: "/projects/parking.jpg",
+  //   type: "app",
+  //   category: "Database",
+  //   year: "2023",
+  //   description:
+  //     "Parking management database system with vehicle records, reporting and search functionality.",
+  //   role: "Full Stack Developer",
+  //   duration: "2 Months",
+  //   platform: "Desktop/Web",
+  //   status: "University Project",
+  //   github: "#",
+  //   privateRepo: true,
+  //   tech: ["PHP", "MySQL", "HTML", "CSS"],
+  //   features: [
+  //     "Vehicle Records",
+  //     "Search",
+  //     "Reports",
+  //     "Authentication",
+  //     "Admin Panel",
+  //     "CRUD Operations",
+  //     "Database Management",
+  //     "Printing"
+  //   ]
+  // }
 ];
 
 export default projects;

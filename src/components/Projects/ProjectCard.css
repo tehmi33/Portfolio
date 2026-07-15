@@ -1,0 +1,278 @@
+.projectCard{
+    position:relative;
+    cursor:pointer;
+
+    background:transparent;
+    border:none;
+    box-shadow:none;
+    backdrop-filter:none;
+
+    padding:10;
+    margin :30px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    aspect-ratio:0.95;
+
+    transition:.4s;
+}
+
+.projectCard:hover{
+    transform:translateY(-12px);
+    box-shadow:none;
+    border:none;
+}
+
+/* ====================================== */
+
+.projectCard.active{
+
+    border-color:#8B5CF6;
+
+    box-shadow:
+
+    0 30px 80px rgba(124,92,255,.25);
+
+}
+
+/* ====================================== */
+/* 
+.cardGlow{
+
+    position:absolute;
+
+   width:420px;
+height:420px;
+
+    right:-100px;
+
+    top:-120px;
+
+    background:
+
+    radial-gradient(
+
+    rgba(124,92,255,.30),
+
+    transparent 70%
+
+    );
+
+    filter:blur(45px);
+
+    opacity:0;
+
+    transition:.45s;
+
+}
+
+.projectCard:hover .cardGlow{
+
+    opacity:1;
+
+} */
+
+/* ====================================== */
+
+.projectNumber{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    font-size:.9rem;
+
+    color:#8B5CF6;
+
+    font-weight:700;
+
+    background:none;
+
+    width:auto;
+
+    height:auto;
+
+}
+
+/* ====================================== */
+
+.projectPreview{
+
+    width:120%;
+
+    height:280px;
+
+    display:flex;
+
+    justify-content:center;
+    gap:20px;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+/* ====================================== */
+.projectBottom{
+
+    margin-bottomf:8px;
+
+    text-align:center;
+
+}
+
+.projectBottom h3{
+
+    font-size:1rem;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+.projectBottom p{
+
+display:none;
+
+}
+
+/* ====================================== */
+
+.techStack{
+
+display:none;
+
+}
+
+.techStack span{
+
+    padding:7px 12px;
+
+    border-radius:18px;
+
+    background:rgba(124,92,255,.10);
+
+    border:1px solid rgba(124,92,255,.15);
+
+    color:#CDBEFF;
+
+    font-size:.72rem;
+
+    transition:.35s;
+
+}
+
+.projectCard:hover .techStack span{
+
+    background:#7C5CFF;
+
+    color:#fff;
+
+}
+
+/* ====================================== */
+
+/* .activeBorder{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:0;
+
+    height:3px;
+
+    background:#8B5CF6;
+
+    transition:.45s;
+
+} */
+
+/* .projectCard:hover .activeBorder,
+
+.projectCard.active .activeBorder{
+
+    width:100%;
+
+} */
+
+/* ======================================
+   Masonry Heights
+====================================== */
+
+/* .projectCard:nth-child(1){
+
+    min-height:420px;
+
+}
+
+.projectCard:nth-child(2){
+
+    min-height:360px;
+
+}
+
+.projectCard:nth-child(3){
+
+    min-height:340px;
+
+}
+
+.projectCard:nth-child(4){
+
+    min-height:380px;
+
+}
+
+.projectCard:nth-child(5){
+
+    min-height:430px;
+
+}
+
+.projectCard:nth-child(6){
+
+    min-height:360px;
+
+} */
+
+/* ====================================== */
+/* 
+.projectCard::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:22px;
+
+    background:
+
+    linear-gradient(
+
+    180deg,
+
+    rgba(255,255,255,.03),
+
+    transparent 30%
+
+    );
+
+    pointer-events:none;
+
+} */
+/* .projectCard{
+
+aspect-ratio:0.9;
+
+} */
