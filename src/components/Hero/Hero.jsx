@@ -131,12 +131,12 @@ useEffect(() => {
           <div className="stats">
 
             <div className="statCard">
-              <h2>20+</h2>
+              <h2>10+</h2>
               <span>Projects</span>
             </div>
 
             <div className="statCard">
-              <h2>2+</h2>
+              <h2>1+</h2>
               <span>Years</span>
             </div>
 

@@ -34,7 +34,7 @@ function ProfileNavbar() {
           </li>
 
           <li>
-            <a href="#">Experience</a>
+            <a href="#">Journey</a>
           </li>
 
           <li>

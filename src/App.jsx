@@ -126,6 +126,7 @@ import ProfileNavbar from "./components/profile_navbar/profile_navbar";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
 import Projects from "./components/Projects";
+import Journey from "./components/Journey/Journey";
 function App(){
 
 return(
@@ -137,6 +138,7 @@ return(
 <Hero/>
 <About/>
 <Projects/>
+<Journey/>
 </>
 
 )

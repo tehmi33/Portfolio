@@ -20,27 +20,7 @@ const DeviceMockup = ({ type, image, title }) => {
 
           {/* Laptop */}
 
-          <motion.div
-            className="laptop"
-            whileHover={{
-              y: -8,
-              rotate: -2,
-              transition: { duration: .3 }
-            }}
-          >
-
-            <div className="laptopTop">
-
-              <img
-                src={image}
-                alt={title}
-              />
-
-            </div>
-
-            <div className="laptopBottom"></div>
-
-          </motion.div>
+        
 
           {/* Tablet */}
 
@@ -61,6 +41,27 @@ const DeviceMockup = ({ type, image, title }) => {
               />
 
             </div>
+
+          </motion.div>
+            <motion.div
+            className="laptop"
+            whileHover={{
+              y: -8,
+              rotate: -2,
+              transition: { duration: .3 }
+            }}
+          >
+
+            <div className="laptopTop">
+
+              <img
+                src={image}
+                alt={title}
+              />
+
+            </div>
+
+            <div className="laptopBottom"></div>
 
           </motion.div>
 
