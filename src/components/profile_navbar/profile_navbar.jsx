@@ -32,7 +32,9 @@ function ProfileNavbar() {
           <li>
             <a href="#">Projects</a>
           </li>
-
+<li>
+            <a href="#">Services</a>
+          </li>
           <li>
             <a href="#">Journey</a>
           </li>
