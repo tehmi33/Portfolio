@@ -241,9 +241,23 @@
     transform:translateX(-50%);
 
     top:5px;
+border-radius:18px;
+    width:90px;
 
+    border:5px solid rgba(255,255,255,.08);
     transition:.45s;
 
+}
+.tablet .appTablet .tabletScreen{
+      width:100%;
+    height:100%;
+}
+
+.tablet .appTablet .tabletScreen img{
+      width:100%;
+    height:100%;
+    object-fit:contain;
+    border-radius:360px; 
 }
 
 .projectCard:hover .appTablet{

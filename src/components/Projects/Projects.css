@@ -24,36 +24,69 @@
 
 .sectionHeader{
     margin-bottom:50px;
+    margin-left:20px;
 }
 
 .sectionTag{
-    display:inline-flex;
-    padding:8px 18px;
-    border-radius:30px;
-    background:rgba(124,92,255,.12);
-    color:#9B73FF;
-    letter-spacing:2px;
-    font-size:.75rem;
+
+    display:inline-block;
+
+    font-size:13px;
+
     font-weight:600;
-    margin-bottom:20px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    color:#D6D1F2;
+
+    margin-bottom:18px;
+
 }
 
 .sectionHeader h2{
-    font-size:4.5rem;
-    line-height:1;
-    color:#fff;
+
+    font-size:30px;
+
+    line-height:1.05;
+
+    font-weight:800;
+
+    color:#F5F5FC;
+
     margin-bottom:25px;
+
 }
 
 .sectionHeader h2 span{
-    color:#8B5CF6;
+
+    background:linear-gradient(
+        90deg,
+        #F5F5FC,
+        #C9C4F3
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    background-clip:text;
+    color:transparent;
+
 }
 
 .sectionHeader p{
+
     max-width:620px;
-    color:#AAA7C7;
-    line-height:2;
-    font-size:1.05rem;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#D6D1F2;
+
+    margin:0;
+
 }
 
 /* =======================================================

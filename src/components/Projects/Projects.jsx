@@ -14,10 +14,6 @@ const Projects = () => {
 
         <div className="sectionHeader">
 
-          <span className="sectionTag">
-            PORTFOLIO
-          </span>
-
           <h2>
             Selected <span>Work</span>
           </h2>

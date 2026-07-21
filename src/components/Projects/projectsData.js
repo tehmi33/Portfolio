@@ -4,8 +4,8 @@ const projects = [
     title: "Car Parking",
     image: "/projects/parking.png",
     type: "website",
-    category: "React",
-    year: "2025",
+    category: "MYSQL",
+    year: "2023",
     description:
       "A modern smart parking platform that allows users to reserve parking spaces, manage bookings, make secure payments and monitor parking availability in real time.",
     role: "Frontend Developer",
@@ -14,7 +14,7 @@ const projects = [
     status: "Private Client",
     github: "#",
     privateRepo: true,
-    tech: ["React", "Redux", "Firebase", "Node.js"],
+    tech: ["MYSQL", "PHP"],
     features: [
       "Authentication",
       "Real-time Booking",
@@ -32,8 +32,8 @@ const projects = [
     title: "Green Harvest",
     image: "/projects/1.jpg",
     type: "website",
-    category: "React",
-    year: "2025",
+    category: "Html/CSS/JS",
+    year: "2024",
     description:
       "Organic produce marketplace connecting farmers with customers through a clean shopping experience featuring secure checkout and order management.",
     role: "Frontend Developer",
@@ -42,7 +42,7 @@ const projects = [
     status: "Academic Project",
     github: "#",
     privateRepo: true,
-    tech: ["React", "Redux", "Firebase"],
+    tech: ["HTML", "CSS", "JavaScript"],
     features: [
       "Product Catalog",
       "Shopping Cart",
