@@ -127,6 +127,7 @@ import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
 import Projects from "./components/Projects";
 import Journey from "./components/Journey/Journey";
+import ContactPortal from "./components/Contact/ContactPortal";
 function App(){
 
 return(
@@ -139,6 +140,7 @@ return(
 <About/>
 <Projects/>
 <Journey/>
+<ContactPortal/>
 </>
 
 )
